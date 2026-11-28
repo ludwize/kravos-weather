@@ -129,7 +129,7 @@ fun SettingsScreen(
         }
         Section("Widget") {
             Text(
-                "Dugo pritisni početni ekran → Vidžeti → Kravos Vreme. Widget se osvežava na svakih 30 minuta.",
+                "Dugo pritisni početni ekran → Vidžeti → Vreme. Widget se osvežava na svakih 30 minuta.",
                 Modifier.padding(horizontal = 16.dp), style = MaterialTheme.typography.bodyMedium,
             )
             if (Build.VERSION.SDK_INT >= 26) {
@@ -146,7 +146,7 @@ fun SettingsScreen(
         }
         Section("O aplikaciji") {
             Text(
-                "Kravos Vreme ${BuildConfig.VERSION_NAME}\n" +
+                "Vreme ${BuildConfig.VERSION_NAME}\n" +
                     "Prognoza: Open-Meteo (ECMWF IFS, DWD ICON, Météo-France i drugi modeli, najbolji za lokaciju)\n" +
                     "Dugoročno: ECMWF EC46 i SEAS5 ansambli\n" +
                     "Vazduh i polen: Copernicus CAMS\n" +

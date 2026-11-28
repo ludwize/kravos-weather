@@ -143,7 +143,7 @@ private fun App(vm: MainViewModel, s: UiState, startScreen: Screen?) {
                     ) {
                         if (place?.isGps == true) { Icon(Icons.Filled.MyLocation, null, Modifier.size(16.dp)); Spacer(Modifier.width(6.dp)) }
                         Column(horizontalAlignment = Alignment.CenterHorizontally) {
-                            Text(place?.name ?: "Kravos Vreme", fontWeight = FontWeight.SemiBold, maxLines = 1)
+                            Text(place?.name ?: "Vreme", fontWeight = FontWeight.SemiBold, maxLines = 1)
                             if (s.loading || s.locating) Text(if (s.locating) "Tražim lokaciju…" else "Osvežavam…", style = MaterialTheme.typography.labelSmall,
                                 color = MaterialTheme.colorScheme.onSurfaceVariant)
                         }
@@ -264,7 +264,7 @@ private fun Onboarding(locating: Boolean, onAllow: () -> Unit, onManual: () -> U
     ) {
         Icon(Icons.Filled.WbSunny, null, Modifier.size(72.dp), tint = MaterialTheme.colorScheme.primary)
         Spacer(Modifier.height(16.dp))
-        Text("Kravos Vreme", style = MaterialTheme.typography.headlineMedium)
+        Text("Vreme", style = MaterialTheme.typography.headlineMedium)
         Spacer(Modifier.height(8.dp))
         Text(
             "Za prognozu na mestu gde se nalaziš treba dozvola za lokaciju. Možeš i ručno da dodaš mesto.",

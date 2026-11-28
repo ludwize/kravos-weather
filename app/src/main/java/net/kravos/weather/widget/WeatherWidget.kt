@@ -76,7 +76,7 @@ class WeatherWidget : GlanceAppWidget() {
                 .clickable(actionStartActivity<MainActivity>()),
         ) {
             if (f == null) {
-                Text("Kravos Vreme", style = TextStyle(color = white, fontWeight = FontWeight.Bold))
+                Text("Vreme", style = TextStyle(color = white, fontWeight = FontWeight.Bold))
                 Text("Otvori aplikaciju da učita prognozu", style = TextStyle(color = dim, fontSize = 12.sp))
                 return@Column
             }

@@ -1,4 +1,4 @@
-# Kravos Vreme
+# Vreme
 
 Lična Android aplikacija za vremensku prognozu (sideload), po uzoru na Weather Channel sa svim „premium“ funkcijama, bez reklama i pretplate.
 

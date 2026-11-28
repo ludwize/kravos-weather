@@ -2,12 +2,12 @@
 <html lang="sr-Latn">
 <head>
 <meta charset="utf-8">
-<!-- Kravos Vreme web -->
+<!-- Vreme web -->
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#2F80ED">
-<title>Kravos Vreme</title>
+<title>Vreme</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232F80ED'/%3E%3Ccircle cx='24' cy='24' r='9' fill='%23FFD54F'/%3E%3Cpath d='M20 46a9 9 0 0 1 1-18 12 12 0 0 1 23 3 8 8 0 0 1-1 15z' fill='%23fff'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 <style>
@@ -138,7 +138,7 @@ footer a { text-decoration: underline; }
 <header class="top">
   <div class="wrap">
     <div class="bar">
-      <div class="logo">Kravos <b>Vreme</b></div>
+      <div class="logo"><b>Vreme</b></div>
       <div class="search">
         <input id="q" type="search" placeholder="Pretraži mesto…" autocomplete="off" aria-label="Pretraga mesta">
         <div class="results" id="res"></div>
@@ -512,7 +512,7 @@ async function render() {
   const token = ++render.n;
   try { const html = await V[tab](); if (token === render.n) app.innerHTML = html; }
   catch (e) { if (token === render.n) app.innerHTML = `<div class="card err">Podaci trenutno nisu dostupni.<br><span class="note">${esc(e.message)}</span><br><br><button class="seg" onclick="render()"><span style="padding:6px 14px">Pokušaj ponovo</span></button></div>`; }
-  document.title = `${state.place.name} · Kravos Vreme`;
+  document.title = `${state.place.name} · Vreme`;
 }
 render.n = 0;
 function renderPlaces() {
