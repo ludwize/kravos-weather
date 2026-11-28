@@ -542,7 +542,7 @@ function locate(manual) {
     state.gps = true; store.set("gps", true);
     if (same) { if (manual) setPlace(prev, false, true); return; }
     let name = "Moja lokacija", region = "";
-    try { const r = await (await fetch(`https://api.bigdatacloud.net/data/reverse-geocode-client?latitude=${lat}&longitude=${lon}&localityLanguage=sr`)).json(); name = latin(r.locality || r.city || name); region = latin(r.countryName || ""); } catch (e) {}
+    try { const r = await (await fetch(`https://api.bigdatacloud.net/data/reverse-geocode-client?latitude=${lat}&longitude=${lon}&localityLanguage=sr`)).json(); name = latin(r.city || r.locality || name).replace(/^(gradska opština|opština|grad)\s+/i, ""); region = latin(r.countryName || ""); } catch (e) {}
     setPlace({ name, region, lat, lon, isGps: true }, false, true);
   }, () => { if (manual) alert("Lokacija nije dozvoljena. Pretraži mesto po imenu."); }, { timeout: 10000, maximumAge: 600000, enableHighAccuracy: false });
 }
