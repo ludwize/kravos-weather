@@ -44,6 +44,7 @@ import net.kravos.weather.work.RefreshWorker
 @Composable
 fun SettingsScreen(
     prefs: Prefs,
+    updater: net.kravos.weather.update.Updater,
     onTemp: (TempUnit) -> Unit,
     onWind: (WindUnit) -> Unit,
     onTheme: (ThemeMode) -> Unit,
@@ -143,6 +144,9 @@ fun SettingsScreen(
                     modifier = Modifier.padding(horizontal = 16.dp, vertical = 8.dp),
                 ) { Text("Dodaj widget na početni ekran") }
             }
+        }
+        Section("Ažuriranje") {
+            net.kravos.weather.ui.components.UpdateSection(updater)
         }
         Section("O aplikaciji") {
             Text(

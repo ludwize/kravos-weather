@@ -117,7 +117,7 @@ private fun App(vm: MainViewModel, s: UiState, startScreen: Screen?) {
             notifPerm.launch(Manifest.permission.POST_NOTIFICATIONS)
         }
     }
-    LifecycleEventEffect(Lifecycle.Event.ON_RESUME) { vm.start() }
+    LifecycleEventEffect(Lifecycle.Event.ON_RESUME) { vm.start(); vm.updater.check() }
 
     BackHandler(enabled = screen != Screen.TODAY) {
         screen = if (screen == Screen.SETTINGS || screen == Screen.PLACES) Screen.TODAY else Screen.TODAY
@@ -168,7 +168,7 @@ private fun App(vm: MainViewModel, s: UiState, startScreen: Screen?) {
         Box(Modifier.fillMaxSize().padding(pad)) {
             when {
                 screen == Screen.SETTINGS -> SettingsScreen(
-                    vm.settings, vm::setTempUnit, vm::setWindUnit, vm::setTheme, vm::setDynamic,
+                    vm.settings, vm.updater, vm::setTempUnit, vm::setWindUnit, vm::setTheme, vm::setDynamic,
                     onGps = { on ->
                         vm.setGps(on)
                         if (on && !net.kravos.weather.location.Locator.hasPermission(vm.getApplication())) {
@@ -215,6 +215,7 @@ private fun App(vm: MainViewModel, s: UiState, startScreen: Screen?) {
                     }
                 }
             }
+            net.kravos.weather.ui.components.UpdateBanner(vm.updater, Modifier.align(Alignment.TopCenter))
         }
     }
 

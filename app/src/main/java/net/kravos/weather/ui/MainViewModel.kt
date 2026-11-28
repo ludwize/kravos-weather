@@ -50,6 +50,8 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
 
     private var searchJob: Job? = null
 
+    val updater = net.kravos.weather.update.Updater(app, net.kravos.weather.data.Http.client(), viewModelScope)
+
     init {
         reloadSettings()
         rebuildPlaces()
