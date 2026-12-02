@@ -24,6 +24,10 @@ class Prefs(context: Context) {
         } ?: emptyList()
         set(v) = sp.edit().putString("places", JSONArray().also { a -> v.forEach { a.put(toJson(it)) } }.toString()).apply()
 
+    var showWarnings: Boolean
+        get() = sp.getBoolean("show_warnings", true)
+        set(v) = sp.edit().putBoolean("show_warnings", v).apply()
+
     var useGps: Boolean
         get() = sp.getBoolean("use_gps", true)
         set(v) = sp.edit().putBoolean("use_gps", v).apply()

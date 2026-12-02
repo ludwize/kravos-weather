@@ -82,10 +82,10 @@ object Meteoalarm {
             val matches = hints.any { h -> areaNorm.any { a -> a.contains(h) || h.contains(a) } }
             out += Warning(
                 id = w.optString("uuid").ifBlank { alert.optString("identifier") + i },
-                event = info.optString("event"),
-                headline = info.optString("headline"),
-                description = info.optString("description"),
-                instruction = info.optString("instruction"),
+                event = Translit.toLatin(info.optString("event")),
+                headline = Translit.toLatin(info.optString("headline")),
+                description = Translit.toLatin(info.optString("description")),
+                instruction = Translit.toLatin(info.optString("instruction")),
                 level = level,
                 areas = areas.map { Translit.toLatin(it) },
                 onset = info.optString("onset").ifBlank { info.optString("effective") },

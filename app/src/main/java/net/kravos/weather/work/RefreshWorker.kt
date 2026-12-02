@@ -78,7 +78,7 @@ class RefreshWorker(ctx: Context, params: WorkerParameters) : CoroutineWorker(ct
 
         // official warnings
         if (prefs.notifyWarnings) {
-            b.warnings.filter { it.matchesPlace || it.level >= 3 }.forEach { w ->
+            b.warnings.filter { it.matchesPlace }.forEach { w ->
                 val key = "warn_${w.id}"
                 if (!prefs.alreadyNotified(key)) {
                     post(ctx, key.hashCode(), App.CH_ALERTS, "${Fmt.warningLabel(w.level)}: ${w.event}",

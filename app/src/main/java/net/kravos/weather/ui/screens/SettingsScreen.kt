@@ -101,6 +101,7 @@ fun SettingsScreen(
             }
         }
         Section("Obaveštenja") {
+            Toggle("Upozorenja na ekranu Danas", "Prikaži zvanična upozorenja za tvoju oblast na vrhu ekrana Danas", prefs.showWarnings) { prefs.showWarnings = it }
             if (Build.VERSION.SDK_INT >= 33) {
                 OutlinedButton(
                     onClick = { notifPerm.launch(Manifest.permission.POST_NOTIFICATIONS) },

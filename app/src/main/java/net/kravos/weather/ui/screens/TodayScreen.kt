@@ -86,11 +86,11 @@ fun TodayScreen(
     val today = f.days.firstOrNull { it.date == now.toLocalDate() } ?: f.days.firstOrNull()
     LazyColumn(Modifier.fillMaxWidth()) {
         // ---------------------------------------------------------------- warnings
-        val warnings = bundle.warnings.filter { it.matchesPlace }.ifEmpty { bundle.warnings.filter { it.level >= 3 } }
+        val warnings = bundle.warnings.filter { it.matchesPlace }
         items(warnings.size) { i -> WarningBanner(warnings[i], onOpenWarning) }
         if (bundle.warnings.isNotEmpty() && warnings.size < bundle.warnings.size) item {
             TextButton(onClick = { onOpenWarning(bundle.warnings.first()) }, modifier = Modifier.padding(horizontal = 16.dp)) {
-                Text("Sva upozorenja u zemlji (${bundle.warnings.size})")
+                Text("Upozorenja za ostatak zemlje (${bundle.warnings.size - warnings.size})")
             }
         }
 

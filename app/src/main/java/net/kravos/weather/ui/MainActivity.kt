@@ -206,7 +206,7 @@ private fun App(vm: MainViewModel, s: UiState, startScreen: Screen?) {
                         Screen.FORECAST -> ForecastScreen(bundle, s.units, forecastTab) { forecastTab = it }
                         Screen.AIR -> AirScreen(bundle)
                         else -> TodayScreen(
-                            bundle, s.units,
+                            if (vm.settings.showWarnings) bundle else bundle.copy(warnings = emptyList()), s.units,
                             onOpenForecast = { forecastTab = it; screen = Screen.FORECAST },
                             onOpenAir = { screen = Screen.AIR },
                             onOpenRadar = { screen = Screen.RADAR },
