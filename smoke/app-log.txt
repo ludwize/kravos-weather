@@ -1,215 +1,221 @@
-292:12-02 21:35:49.303   519  1931 V SplashScreenExceptionList: SplashScreen checking exception for package net.kravos.weather (target sdk:35) -> false
-296:12-02 21:35:49.306   519  1931 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=net.kravos.weather/.ui.MainActivity} with LAUNCH_SINGLE_TOP from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
-299:12-02 21:35:49.324   834   868 V WindowManagerShell: Transition requested: android.os.BinderProxy@97edbbc TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=net.kravos.weather/.ui.MainActivity } baseActivity=ComponentInfo{net.kravos.weather/net.kravos.weather.ui.MainActivity} topActivity=ComponentInfo{net.kravos.weather/net.kravos.weather.ui.MainActivity} origActivity=null realActivity=ComponentInfo{net.kravos.weather/net.kravos.weather.ui.MainActivity} numActivities=1 lastActiveTime=39141 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@15f0745} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{e0b4e9a net.kravos.weather.ui.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
-308:12-02 21:35:49.353   519  1943 D CoreBackPreview: Window{16a83ec u0 Splash Screen net.kravos.weather}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@a70bdbb, mPriority=0, mIsAnimationCallback=false}
-390:12-02 21:35:49.517   519   539 V WindowManager: Sent Transition #6 createdAt=12-02 21:35:49.265 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=net.kravos.weather/.ui.MainActivity } baseActivity=ComponentInfo{net.kravos.weather/net.kravos.weather.ui.MainActivity} topActivity=ComponentInfo{net.kravos.weather/net.kravos.weather.ui.MainActivity} origActivity=null realActivity=ComponentInfo{net.kravos.weather/net.kravos.weather.ui.MainActivity} numActivities=1 lastActiveTime=39141 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{37d3d13 Task{6a7d1fd #8 type=standard A=10192:net.kravos.weather}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{4a0fb50 net.kravos.weather.ui.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
-393:12-02 21:35:49.523   519   539 V WindowManager:     info={id=6 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{37d3d13 Task{6a7d1fd #8 type=standard A=10192:net.kravos.weather}}} m=OPEN f=NONE leash=Surface(name=Task=8)/@0x95fb9fa sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{WCT{RemoteToken{c04f905 Task{2aa45e #1 type=home}}} m=TO_BACK f=SHOW_WALLPAPER leash=Surface(name=Task=1)/@0xe2072fd sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0}]}
-426:12-02 21:35:49.633   519   550 I ActivityManager: Start proc 3189:net.kravos.weather/u0a192 for next-top-activity {net.kravos.weather/net.kravos.weather.ui.MainActivity}
-594:12-02 21:35:50.167  3189  3189 D nativeloader: Configuring clns-6 for other apk /data/app/~~FcodDZPToxPNNPiSryJ9HA==/net.kravos.weather-5QGtHAfT6TGGtiWYEZRCxw==/base.apk. target_sdk_version=35, uses_libraries=, library_path=/data/app/~~FcodDZPToxPNNPiSryJ9HA==/net.kravos.weather-5QGtHAfT6TGGtiWYEZRCxw==/lib/x86_64:/data/app/~~FcodDZPToxPNNPiSryJ9HA==/net.kravos.weather-5QGtHAfT6TGGtiWYEZRCxw==/base.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/net.kravos.weather
-598:12-02 21:35:50.172  3189  3189 V GraphicsEnvironment: ANGLE GameManagerService for net.kravos.weather: false
-599:12-02 21:35:50.172  3189  3189 V GraphicsEnvironment: net.kravos.weather is not listed in per-application setting
-738:12-02 21:35:50.272   519   548 D AppWidgetServiceImpl: Provider info from ComponentInfo{net.kravos.weather/net.kravos.weather.widget.WeatherWidgetReceiver} won't be persisted.
-806:12-02 21:35:50.375   519  1919 D CoreBackPreview: Window{a0d235e u0 net.kravos.weather/net.kravos.weather.ui.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@9b33c3b, mPriority=0, mIsAnimationCallback=false}
-863:12-02 21:35:50.533   519   535 E JobScheduler.JobStatus: App net.kravos.weather became active but still in NEVER bucket
-1142:12-02 21:35:50.586   519   812 D ConnectivityService: requestNetwork for uid/pid:10192/3189 activeRequest: null callbackRequest: 85 [NetworkRequest [ REQUEST id=86, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: net.kravos.weather UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
-1145:12-02 21:35:50.595   519   752 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=86, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: net.kravos.weather UnderlyingNetworks: Null] ]
-1146:12-02 21:35:50.595   519   752 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=86, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: net.kravos.weather UnderlyingNetworks: Null] ]
-1147:12-02 21:35:50.595   519   752 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=86, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: net.kravos.weather UnderlyingNetworks: Null] ]
-1148:12-02 21:35:50.595   519   752 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=86, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: net.kravos.weather UnderlyingNetworks: Null] ]
-1446:12-02 21:35:51.379   519  1945 D CoreBackPreview: Window{16a83ec u0 Splash Screen net.kravos.weather}: Setting back callback null
-1447:12-02 21:35:51.379   519  1809 W InputManager-JNI: Input channel object '16a83ec Splash Screen net.kravos.weather (client)' was disposed without first being removed with the input manager!
-1453:12-02 21:35:51.392  3189  3189 D WM-WorkerWrapper: Starting work for net.kravos.weather.work.RefreshWorker
-1466:12-02 21:35:51.451   519  1942 I ImeTracker: net.kravos.weather:7faa17f5: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
-1467:12-02 21:35:51.451   519  1942 I ImeTracker: net.kravos.weather:7faa17f5: onCancelled at PHASE_SERVER_SHOULD_HIDE
-1502:12-02 21:35:51.463  3189  3345 I WM-WorkerWrapper: Worker result SUCCESS for Work [ id=2811afc7-26a1-449a-95c2-bb71dfc7e51f, tags={ net.kravos.weather.work.RefreshWorker } ]
-1558:12-02 21:35:51.564   519   539 I ActivityTaskManager: Displayed net.kravos.weather/.ui.MainActivity for user 0: +2s126ms
-1560:12-02 21:35:51.565   519  1946 E JobScheduler.JobStatus: App net.kravos.weather became active but still in NEVER bucket
-1571:12-02 21:35:51.581  3189  3345 D WM-WorkerWrapper: Delaying execution for net.kravos.weather.work.RefreshWorker because it is being executed before schedule.
-1594:12-02 21:35:51.607   519  1809 W JobScheduler: Job didn't exist in JobStore: bc7d964 {androidx.work.systemjobscheduler} #u0a192/0 @androidx.work.systemjobscheduler@net.kravos.weather/androidx.work.impl.background.systemjob.SystemJobService
-1604:12-02 21:35:51.632  1501  1501 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=net.kravos.weather fieldId=0 fieldName=null extras=null}, false)
-1623:12-02 21:35:51.655   519   886 E JobScheduler.JobStatus: App net.kravos.weather became active but still in NEVER bucket
-3187:12-02 21:35:53.537   519   548 D AppWidgetServiceImpl: Provider info from ComponentInfo{net.kravos.weather/net.kravos.weather.widget.WeatherWidgetReceiver} won't be persisted.
-3441:12-02 21:35:53.993  1597  1597 I AiAiEcho: AppFetcherImplV2 updateApps package:[net.kravos.weather], userId:[0], reason:[package is added.].
-3832:12-02 21:35:54.733  1597  1597 I AiAiEcho: AppFetcherImpl onPackageChanged net.kravos.weather.
-3833:12-02 21:35:54.733  1597  2615 I AiAiEcho: AppIndexer Package:[net.kravos.weather] UserProfile:[0] Enabled:[true].
-3834:12-02 21:35:54.733  1597  2615 I AiAiEcho: AppFetcherImplV2 updateApps package:[net.kravos.weather], userId:[0], reason:[package is updated.].
-3987:12-02 21:35:54.995  1043  1043 D CarrierSvcBindHelper: onPackageModified: net.kravos.weather
-4003:12-02 21:35:55.016  1043  1329 D ImsResolver: maybeAddedImsService, packageName: net.kravos.weather
-4529:12-02 21:35:55.910  3189  3867 D ProfileInstaller: Installing profile for net.kravos.weather
-5890:12-02 21:35:57.677  3189  3189 I KravosWeather: located Novi Beograd 44.817598333333336,20.412198333333333 RS
-6059:12-02 21:35:57.886  3189  3339 I KravosWeather: GET https://api.open-meteo.com/v1/forecast?latitude=44.8176&longitude=20.4122&timezone=auto&past_days=1&forecast_days=16&wind_speed_unit=kmh&current=temperature_2m, -> 200 (39839 b) {"latitude":44.824757,"longitude":20.41275,"generationtime_ms":6.240487098693848,"utc_offset_seconds":3600,"timezone":"Europe/Belgrade","timezone_abbreviation":"GMT+1","elevation":78.0,"current_units":{"time":"iso8601","
-6235:12-02 21:35:58.072  1597  1597 I AiAiEcho: AppFetcherImpl onPackageChanged net.kravos.weather.
-6271:12-02 21:35:58.149  1597  3745 I AiAiEcho: AppIndexer Package:[net.kravos.weather] UserProfile:[0] Enabled:[true].
-6272:12-02 21:35:58.150  1597  3745 I AiAiEcho: AppFetcherImplV2 updateApps package:[net.kravos.weather], userId:[0], reason:[package is updated.].
-6342:12-02 21:35:58.250  3189  4066 I KravosWeather: GET https://seasonal-api.open-meteo.com/v1/seasonal?latitude=44.8176&longitude=20.4122&timezone=auto&forecast_days=46&daily=temperature_2m_max,temperature_2m_min,pr -> 200 (43603 b) {"latitude":44.824356,"longitude":20.181818,"generationtime_ms":1.654505729675293,"utc_offset_seconds":3600,"timezone":"Europe/Belgrade","timezone_abbreviation":"GMT+1","elevation":78.0,"daily_units":{"time":"iso8601","t
-6344:12-02 21:35:58.264  3189  4065 I KravosWeather: GET https://seasonal-api.open-meteo.com/v1/seasonal?latitude=44.8176&longitude=20.4122&timezone=auto&weekly=temperature_2m_mean,temperature_2m_anomaly,precipitation -> 200 (1346 b) {"latitude":44.824356,"longitude":20.181818,"generationtime_ms":0.11181831359863281,"utc_offset_seconds":3600,"timezone":"Europe/Belgrade","timezone_abbreviation":"GMT+1","elevation":78.0,"weekly_units":{"time":"iso8601"
-6359:12-02 21:35:58.277  3189  3335 I KravosWeather: GET https://air-quality-api.open-meteo.com/v1/air-quality?latitude=44.8176&longitude=20.4122&timezone=auto&forecast_days=5&current=european_aqi,us_aqi,pm10,pm2_5,ni -> 200 (8244 b) {"latitude":44.8,"longitude":20.400002,"generationtime_ms":0.9163618087768555,"utc_offset_seconds":3600,"timezone":"Europe/Belgrade","timezone_abbreviation":"GMT+1","elevation":78.0,"current_units":{"time":"iso8601","int
-6360:12-02 21:35:58.287  3189  4064 I KravosWeather: GET https://seasonal-api.open-meteo.com/v1/seasonal?latitude=44.8176&longitude=20.4122&timezone=auto&monthly=temperature_2m_mean,temperature_2m_anomaly,precipitatio -> 200 (650 b) {"latitude":44.824356,"longitude":20.181818,"generationtime_ms":0.16546249389648438,"utc_offset_seconds":3600,"timezone":"Europe/Belgrade","timezone_abbreviation":"GMT+1","elevation":78.0,"monthly_units":{"time":"iso8601
-7007:12-02 21:35:59.948  1393  4178 I FontLog : Package net.kravos.weather has no metadata [CONTEXT service_id=132 ]
-7024:12-02 21:35:59.985  1431  3216 I BlockstoreStorage: Clearing Blockstore Data for package net.kravos.weather [CONTEXT service_id=258 ]
-7330:12-02 21:36:01.137  3189  3336 I KravosWeather: GET https://feeds.meteoalarm.org/api/v1/warnings/feeds-serbia -> 200 (1071671 b) {"warnings":[{"alert":{"identifier":"2.49.0.0.688.0.20261127063003.899702","incidents":"Update","info":[{"area":[{"areaDesc":"Pomoravlje","geocode":[{"value":"RS008","valueName":"EMMA_ID"}]}],"audience":"Private","catego
-7343:12-02 21:36:01.214  3189  3189 I KravosWeather: long range: days=46 weeks=6 months=6
-7346:12-02 21:36:01.219  3189  3189 I KravosWeather: bundle Novi Beograd: fc=true hours=408 days=17 min15=24 air=true eaqi=108.0 pollen={ALDER=0.0, BIRCH=0.0, OLIVE=0.0, GRASS=0.0, MUGWORT=0.0, RAGWEED=0.0} warnings=64
-16057:12-02 21:36:16.788  4828  4828 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-16120:12-02 21:36:16.812  4828  4828 I AndroidRuntime: Using default boot image
-16121:12-02 21:36:16.812  4828  4828 I AndroidRuntime: Leaving lock profiling enabled
-17275:12-02 21:36:17.218  4828  4828 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-18277:12-02 21:36:18.499  4828  4828 D AndroidRuntime: Shutting down VM
-20715:12-02 21:36:22.492  5190  5190 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-20717:12-02 21:36:22.497  5190  5190 I AndroidRuntime: Using default boot image
-20718:12-02 21:36:22.497  5190  5190 I AndroidRuntime: Leaving lock profiling enabled
-20755:12-02 21:36:22.629  5190  5190 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-21359:12-02 21:36:23.704  5190  5190 D AndroidRuntime: Shutting down VM
-39364:12-02 21:36:47.004  6116  6116 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-39365:12-02 21:36:47.014  6116  6116 I AndroidRuntime: Using default boot image
-39366:12-02 21:36:47.014  6116  6116 I AndroidRuntime: Leaving lock profiling enabled
-39646:12-02 21:36:47.231  6116  6116 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-42134:12-02 21:36:48.307  6116  6116 D AndroidRuntime: Shutting down VM
-43689:12-02 21:36:49.831   519   542 W ActivityTaskManager: Activity top resumed state loss timeout for ActivityRecord{b914bcb u0 net.kravos.weather/.ui.MainActivity t8}
-43900:12-02 21:36:50.256   519   539 V WindowManager:     info={id=7 t=TO_FRONT f=0x80 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{c04f905 Task{2aa45e #1 type=home}}} m=TO_FRONT f=SHOW_WALLPAPER|MOVE_TO_TOP leash=Surface(name=Task=1)/@0xe2072fd sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{WCT{RemoteToken{37d3d13 Task{6a7d1fd #8 type=standard A=10192:net.kravos.weather}}} m=TO_BACK f=NONE leash=Surface(name=Task=8)/@0x95fb9fa sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{null m=TO_FRONT f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{fcb1abe token=android.os.Binder@613da40})/@0x5124f48 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0}]}
-50314:12-02 21:36:57.961  6311  6311 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-50315:12-02 21:36:57.964  6311  6311 I AndroidRuntime: Using default boot image
-50316:12-02 21:36:57.964  6311  6311 I AndroidRuntime: Leaving lock profiling enabled
-50329:12-02 21:36:58.033  6311  6311 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-50444:12-02 21:36:59.077  6311  6311 D AndroidRuntime: Shutting down VM
-50682:12-02 21:37:05.765  6372  6372 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-50683:12-02 21:37:05.768  6372  6372 I AndroidRuntime: Using default boot image
-50684:12-02 21:37:05.768  6372  6372 I AndroidRuntime: Leaving lock profiling enabled
-50697:12-02 21:37:05.836  6372  6372 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-50788:12-02 21:37:06.872  6372  6372 D AndroidRuntime: Shutting down VM
-51613:12-02 21:37:22.175  6468  6468 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-51614:12-02 21:37:22.180  6468  6468 I AndroidRuntime: Using default boot image
-51615:12-02 21:37:22.180  6468  6468 I AndroidRuntime: Leaving lock profiling enabled
-51632:12-02 21:37:22.411  6468  6468 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-51865:12-02 21:37:23.469  6468  6468 D AndroidRuntime: Shutting down VM
-52401:12-02 21:37:24.533   519   539 V WindowManager:     info={id=8 t=TO_FRONT f=0x80 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{c04f905 Task{2aa45e #1 type=home}}} m=TO_FRONT f=SHOW_WALLPAPER|MOVE_TO_TOP leash=Surface(name=Task=1)/@0xe2072fd sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{WCT{RemoteToken{37d3d13 Task{6a7d1fd #8 type=standard A=10192:net.kravos.weather}}} m=TO_BACK f=NONE leash=Surface(name=Task=8)/@0x95fb9fa sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{null m=TO_FRONT f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{fcb1abe token=android.os.Binder@613da40})/@0x5124f48 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0}]}
-52736:12-02 21:37:38.193  6595  6595 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-52737:12-02 21:37:38.197  6595  6595 I AndroidRuntime: Using default boot image
-52738:12-02 21:37:38.197  6595  6595 I AndroidRuntime: Leaving lock profiling enabled
-52751:12-02 21:37:38.300  6595  6595 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-52804:12-02 21:37:39.320  6595  6595 D AndroidRuntime: Shutting down VM
-52944:12-02 21:37:40.362   519   539 V WindowManager:     info={id=9 t=TO_FRONT f=0x80 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{c04f905 Task{2aa45e #1 type=home}}} m=TO_FRONT f=SHOW_WALLPAPER|MOVE_TO_TOP leash=Surface(name=Task=1)/@0xe2072fd sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{WCT{RemoteToken{37d3d13 Task{6a7d1fd #8 type=standard A=10192:net.kravos.weather}}} m=TO_BACK f=NONE leash=Surface(name=Task=8)/@0x95fb9fa sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{null m=TO_FRONT f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{fcb1abe token=android.os.Binder@613da40})/@0x5124f48 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0}]}
-52974:12-02 21:37:40.778  3189  3336 I KravosWeather: GET https://api.rainviewer.com/public/weather-maps.json -> 200 (818 b) {"version":"2.0","generated":1796247321,"host":"https://tilecache.rainviewer.com","radar":{"past":[{"time":1796239800,"path":"/v2/radar/d38101a70ebc"},{"time":1796240400,"path":"/v2/radar/7bfa4b8d3157"},{"time":179624100
-53326:12-02 21:38:03.398  6707  6707 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-53327:12-02 21:38:03.401  6707  6707 I AndroidRuntime: Using default boot image
-53328:12-02 21:38:03.401  6707  6707 I AndroidRuntime: Leaving lock profiling enabled
-53343:12-02 21:38:03.474  6707  6707 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-53387:12-02 21:38:04.500  6707  6707 D AndroidRuntime: Shutting down VM
-53533:12-02 21:38:16.566  6804  6804 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-53534:12-02 21:38:16.569  6804  6804 I AndroidRuntime: Using default boot image
-53535:12-02 21:38:16.569  6804  6804 I AndroidRuntime: Leaving lock profiling enabled
-53548:12-02 21:38:16.634  6804  6804 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-53652:12-02 21:38:17.675  6804  6804 D AndroidRuntime: Shutting down VM
-53869:12-02 21:38:21.800  6848  6848 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-53870:12-02 21:38:21.803  6848  6848 I AndroidRuntime: Using default boot image
-53871:12-02 21:38:21.803  6848  6848 I AndroidRuntime: Leaving lock profiling enabled
-53887:12-02 21:38:21.870  6848  6848 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-53932:12-02 21:38:22.904  6848  6848 D AndroidRuntime: Shutting down VM
-54128:12-02 21:38:24.634  3189  3335 I KravosWeather: GET https://api.open-meteo.com/v1/forecast?latitude=49.121,49.121,49.121,49.121,49.121,49.121,49.121,49.121,49.121,48.018,48.018,48.018,48.018,48.018,48.018,48.018, -> 200 (190898 b) [{"latitude":49.12053,"longitude":16.16495,"generationtime_ms":0.883936882019043,"utc_offset_seconds":3600,"timezone":"Europe/Prague","timezone_abbreviation":"GMT+1","elevation":391.0,"hourly_units":{"time":"iso8601","te
-54143:12-02 21:38:41.967  6895  6895 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-54144:12-02 21:38:41.970  6895  6895 I AndroidRuntime: Using default boot image
-54145:12-02 21:38:41.970  6895  6895 I AndroidRuntime: Leaving lock profiling enabled
-54158:12-02 21:38:42.036  6895  6895 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-54217:12-02 21:38:43.070  6895  6895 D AndroidRuntime: Shutting down VM
-54293:12-02 21:38:53.154  6924  6924 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-54294:12-02 21:38:53.157  6924  6924 I AndroidRuntime: Using default boot image
-54295:12-02 21:38:53.157  6924  6924 I AndroidRuntime: Leaving lock profiling enabled
-54308:12-02 21:38:53.220  6924  6924 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-54362:12-02 21:38:54.250  6924  6924 D AndroidRuntime: Shutting down VM
-54443:12-02 21:39:04.309  6947  6947 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-54444:12-02 21:39:04.313  6947  6947 I AndroidRuntime: Using default boot image
-54445:12-02 21:39:04.313  6947  6947 I AndroidRuntime: Leaving lock profiling enabled
-54458:12-02 21:39:04.381  6947  6947 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-54503:12-02 21:39:05.411  6947  6947 D AndroidRuntime: Shutting down VM
-54611:12-02 21:39:06.341   519   539 V WindowManager:     info={id=10 t=TO_FRONT f=0x80 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{c04f905 Task{2aa45e #1 type=home}}} m=TO_FRONT f=SHOW_WALLPAPER|MOVE_TO_TOP leash=Surface(name=Task=1)/@0xe2072fd sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{WCT{RemoteToken{37d3d13 Task{6a7d1fd #8 type=standard A=10192:net.kravos.weather}}} m=TO_BACK f=NONE leash=Surface(name=Task=8)/@0x95fb9fa sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{null m=TO_FRONT f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{fcb1abe token=android.os.Binder@613da40})/@0x5124f48 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0}]}
-54646:12-02 21:39:11.349  6980  6980 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-54647:12-02 21:39:11.351  6980  6980 I AndroidRuntime: Using default boot image
-54648:12-02 21:39:11.351  6980  6980 I AndroidRuntime: Leaving lock profiling enabled
-54661:12-02 21:39:11.414  6980  6980 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-54788:12-02 21:39:12.445  6980  6980 D AndroidRuntime: Shutting down VM
-54821:12-02 21:39:18.475  7007  7007 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-54822:12-02 21:39:18.478  7007  7007 I AndroidRuntime: Using default boot image
-54823:12-02 21:39:18.478  7007  7007 I AndroidRuntime: Leaving lock profiling enabled
-54836:12-02 21:39:18.544  7007  7007 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-54907:12-02 21:39:19.564  7007  7007 D AndroidRuntime: Shutting down VM
-54976:12-02 21:39:20.448  3189  3189 I ImeTracker: net.kravos.weather:b938ed75: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT_BY_INSETS_API
-54981:12-02 21:39:20.450  1501  1501 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x8001(Normal) imeOptions=0x2000006 privateImeOptions=null actionName=DONE actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=null label=null packageName=net.kravos.weather fieldId=-1 fieldName=null extras=Bundle[mParcelledData.dataSize=404]}, false)
-54989:12-02 21:39:20.456  3189  3189 I ImeTracker: net.kravos.weather:1e5e212b: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
-55007:12-02 21:39:20.473  1501  1501 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x8001(Normal) imeOptions=0x2000006 privateImeOptions=null actionName=DONE actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=null label=null packageName=net.kravos.weather fieldId=-1 fieldName=null extras=Bundle[mParcelledData.dataSize=404]}, true)
-55011:12-02 21:39:20.475  1501  1501 I GoogleInputMethodService: GoogleInputMethodService.onStartInputView():1995 onStartInputView(EditorInfo{inputType=0x8001(Normal) imeOptions=0x2000006 privateImeOptions=null actionName=DONE actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=null label=null packageName=net.kravos.weather fieldId=-1 fieldName=null extras=Bundle[{android.support.text.emoji.emojiCompat_metadataVersion=9, androidx.core.view.inputmethod.EditorInfoCompat.STYLUS_HANDWRITING_ENABLED=true, android.support.text.emoji.emojiCompat_replaceAll=false}]}, false)
-55022:12-02 21:39:20.512  1501  1501 I AndroidIME: AbstractIme.onActivate():86 LatinIme.onActivate() : EditorInfo = inputType=0x8001(Normal) imeOptions=0x2000006 privateImeOptions=null actionName=DONE actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=null label=null packageName=net.kravos.weather fieldId=-1 fieldName=null extras=Bundle[{android.support.text.emoji.emojiCompat_metadataVersion=9, androidx.core.view.inputmethod.EditorInfoCompat.STYLUS_HANDWRITING_ENABLED=true, android.support.text.emoji.emojiCompat_replaceAll=false}], IncognitoMode = false, DeviceLocked = false
-55044:12-02 21:39:20.534   519   906 I ImeTracker: net.kravos.weather:b938ed75: onFailed at PHASE_WM_SHOW_IME_RUNNER
-55045:12-02 21:39:20.536   519  1952 D CoreBackPreview: Window{a0d235e u0 net.kravos.weather/net.kravos.weather.ui.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@6525850, mPriority=0, mIsAnimationCallback=false}
-55269:12-02 21:39:21.146  3189  3189 I ImeTracker: net.kravos.weather:1e5e212b: onShown
-55468:12-02 21:39:24.629  3189  3335 I KravosWeather: GET https://geocoding-api.open-meteo.com/v1/search?name=Thessaloniki&count=12&language=sr&format=json -> 200 (1163 b) {"results":[{"id":734077,"name":"Solun","latitude":40.64072,"longitude":22.93493,"elevation":-9999.0,"feature_code":"PPLA","country_code":"GR","admin1_id":6697801,"admin2_id":734075,"admin3_id":8133841,"timezone":"Europe
-55485:12-02 21:39:29.661  7080  7080 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-55486:12-02 21:39:29.664  7080  7080 I AndroidRuntime: Using default boot image
-55487:12-02 21:39:29.664  7080  7080 I AndroidRuntime: Leaving lock profiling enabled
-55500:12-02 21:39:29.725  7080  7080 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-55546:12-02 21:39:30.743  7080  7080 D AndroidRuntime: Shutting down VM
-55679:12-02 21:39:31.388  3189  3189 E FrameTracker: force finish cuj, time out: J<IME_INSETS_ANIMATION::0@1@net.kravos.weather>
-55723:12-02 21:39:31.627  3189  3189 I ImeTracker: net.kravos.weather:c86cdaa5: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
-55724:12-02 21:39:31.627  3189  3189 I ImeTracker: net.kravos.weather:d1c32c6b: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
-55732:12-02 21:39:31.632  1501  1501 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=net.kravos.weather fieldId=0 fieldName=null extras=null}, true)
-55737:12-02 21:39:31.636  3189  3189 I ImeTracker: net.kravos.weather:d1c32c6b: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
-55739:12-02 21:39:31.636   519   822 D CoreBackPreview: Window{a0d235e u0 net.kravos.weather/net.kravos.weather.ui.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@244a0a5, mPriority=0, mIsAnimationCallback=false}
-55740:12-02 21:39:31.646  3189  3189 I ImeTracker: net.kravos.weather:103d984f: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
-55741:12-02 21:39:31.646   519  1952 I ImeTracker: net.kravos.weather:103d984f: onCancelled at PHASE_SERVER_SHOULD_HIDE
-55742:12-02 21:39:31.647  3189  3189 I ImeTracker: net.kravos.weather:c86cdaa5: onHidden
-55744:12-02 21:39:31.654  3189  3335 I KravosWeather: GET https://api.open-meteo.com/v1/forecast?latitude=40.6407&longitude=22.9349&timezone=auto&past_days=1&forecast_days=16&wind_speed_unit=kmh&current=temperature_2m, -> 200 (38695 b) {"latitude":40.665985,"longitude":22.88998,"generationtime_ms":6.148099899291992,"utc_offset_seconds":7200,"timezone":"Europe/Athens","timezone_abbreviation":"GMT+2","elevation":10.0,"current_units":{"time":"iso8601","in
-55746:12-02 21:39:31.892  3189  3189 W FrameTracker: Missed SF frame:UNKNOWN: 80, 14847, 0, CUJ=J<IME_INSETS_ANIMATION::1@1@net.kravos.weather>
-55747:12-02 21:39:32.106  3189  7104 I KravosWeather: GET https://seasonal-api.open-meteo.com/v1/seasonal?latitude=40.6407&longitude=22.9349&timezone=auto&monthly=temperature_2m_mean,temperature_2m_anomaly,precipitatio -> 200 (644 b) {"latitude":40.6089,"longitude":23.0,"generationtime_ms":0.6517171859741211,"utc_offset_seconds":7200,"timezone":"Europe/Athens","timezone_abbreviation":"GMT+2","elevation":10.0,"monthly_units":{"time":"iso8601","tempera
-55748:12-02 21:39:32.106  3189  3336 I KravosWeather: GET https://air-quality-api.open-meteo.com/v1/air-quality?latitude=40.6407&longitude=22.9349&timezone=auto&forecast_days=5&current=european_aqi,us_aqi,pm10,pm2_5,ni -> 200 (8163 b) {"latitude":40.6,"longitude":22.900002,"generationtime_ms":1.369476318359375,"utc_offset_seconds":7200,"timezone":"Europe/Athens","timezone_abbreviation":"GMT+2","elevation":10.0,"current_units":{"time":"iso8601","interv
-55749:12-02 21:39:32.134  3189  7107 I KravosWeather: GET https://seasonal-api.open-meteo.com/v1/seasonal?latitude=40.6407&longitude=22.9349&timezone=auto&forecast_days=46&daily=temperature_2m_max,temperature_2m_min,pr -> 200 (43610 b) {"latitude":40.6089,"longitude":23.0,"generationtime_ms":2.0183324813842773,"utc_offset_seconds":7200,"timezone":"Europe/Athens","timezone_abbreviation":"GMT+2","elevation":10.0,"daily_units":{"time":"iso8601","temperatu
-55750:12-02 21:39:32.141  3189  7105 I KravosWeather: GET https://seasonal-api.open-meteo.com/v1/seasonal?latitude=40.6407&longitude=22.9349&timezone=auto&weekly=temperature_2m_mean,temperature_2m_anomaly,precipitation -> 200 (1335 b) {"latitude":40.6089,"longitude":23.0,"generationtime_ms":0.15628337860107422,"utc_offset_seconds":7200,"timezone":"Europe/Athens","timezone_abbreviation":"GMT+2","elevation":10.0,"weekly_units":{"time":"iso8601","tempera
-55751:12-02 21:39:33.100  3189  7108 I KravosWeather: GET https://feeds.meteoalarm.org/api/v1/warnings/feeds-greece -> 200 (212336 b) {"warnings":[{"alert":{"identifier":"2.49.0.0.300.0.GR.261127102700.020000002","incidents":"Update","info":[{"area":[{"areaDesc":"West Sterea","geocode":[{"value":"GR002","valueName":"EMMA_ID"}]}],"category":["Met"],"cer
-55752:12-02 21:39:33.118  3189  3189 I KravosWeather: long range: days=46 weeks=6 months=6
-55753:12-02 21:39:33.118  3189  3189 I KravosWeather: bundle Solun: fc=true hours=408 days=17 min15=24 air=true eaqi=46.0 pollen={ALDER=0.0, BIRCH=0.0, OLIVE=0.0, GRASS=0.0, MUGWORT=0.0, RAGWEED=0.0} warnings=8
-55779:12-02 21:39:49.304  7137  7137 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-55780:12-02 21:39:49.308  7137  7137 I AndroidRuntime: Using default boot image
-55781:12-02 21:39:49.308  7137  7137 I AndroidRuntime: Leaving lock profiling enabled
-55794:12-02 21:39:49.372  7137  7137 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-55878:12-02 21:39:50.403  7137  7137 D AndroidRuntime: Shutting down VM
-55926:12-02 21:39:56.429  7165  7165 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-55927:12-02 21:39:56.432  7165  7165 I AndroidRuntime: Using default boot image
-55928:12-02 21:39:56.432  7165  7165 I AndroidRuntime: Leaving lock profiling enabled
-55941:12-02 21:39:56.496  7165  7165 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-55988:12-02 21:39:57.511  7165  7165 D AndroidRuntime: Shutting down VM
-56094:12-02 21:40:11.097  7205  7205 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-56095:12-02 21:40:11.101  7205  7205 I AndroidRuntime: Using default boot image
-56096:12-02 21:40:11.101  7205  7205 I AndroidRuntime: Leaving lock profiling enabled
-56109:12-02 21:40:11.163  7205  7205 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-56170:12-02 21:40:12.186  7205  7205 D AndroidRuntime: Shutting down VM
-56328:12-02 21:40:18.117  7230  7230 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-56329:12-02 21:40:18.120  7230  7230 I AndroidRuntime: Using default boot image
-56330:12-02 21:40:18.120  7230  7230 I AndroidRuntime: Leaving lock profiling enabled
-56343:12-02 21:40:18.184  7230  7230 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-56390:12-02 21:40:19.199  7230  7230 D AndroidRuntime: Shutting down VM
-56469:12-02 21:40:20.119  3189  3189 I KravosWeather: long range: days=46 weeks=6 months=6
-56470:12-02 21:40:20.119  3189  3189 I KravosWeather: bundle Novi Beograd: fc=true hours=408 days=17 min15=24 air=true eaqi=108.0 pollen={ALDER=0.0, BIRCH=0.0, OLIVE=0.0, GRASS=0.0, MUGWORT=0.0, RAGWEED=0.0} warnings=64
-57626:12-02 21:40:33.811  7306  7306 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-57627:12-02 21:40:33.813  7306  7306 I AndroidRuntime: Using default boot image
-57628:12-02 21:40:33.813  7306  7306 I AndroidRuntime: Leaving lock profiling enabled
-57641:12-02 21:40:33.881  7306  7306 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-57695:12-02 21:40:34.909  7306  7306 D AndroidRuntime: Shutting down VM
-57793:12-02 21:40:35.839   519   539 V WindowManager:     info={id=11 t=TO_FRONT f=0x80 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{c04f905 Task{2aa45e #1 type=home}}} m=TO_FRONT f=SHOW_WALLPAPER|MOVE_TO_TOP leash=Surface(name=Task=1)/@0xe2072fd sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{WCT{RemoteToken{37d3d13 Task{6a7d1fd #8 type=standard A=10192:net.kravos.weather}}} m=TO_BACK f=NONE leash=Surface(name=Task=8)/@0x95fb9fa sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{null m=TO_FRONT f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{fcb1abe token=android.os.Binder@613da40})/@0x5124f48 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0}]}
-57864:12-02 21:40:40.948  7343  7343 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-57865:12-02 21:40:40.951  7343  7343 I AndroidRuntime: Using default boot image
-57866:12-02 21:40:40.951  7343  7343 I AndroidRuntime: Leaving lock profiling enabled
-57879:12-02 21:40:41.018  7343  7343 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-57925:12-02 21:40:42.037  7343  7343 D AndroidRuntime: Shutting down VM
-58091:12-02 21:40:43.069   519   539 V WindowManager:     info={id=12 t=TO_FRONT f=0x80 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{c04f905 Task{2aa45e #1 type=home}}} m=TO_FRONT f=SHOW_WALLPAPER|MOVE_TO_TOP leash=Surface(name=Task=1)/@0xe2072fd sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{WCT{RemoteToken{37d3d13 Task{6a7d1fd #8 type=standard A=10192:net.kravos.weather}}} m=TO_BACK f=NONE leash=Surface(name=Task=8)/@0x95fb9fa sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{null m=TO_FRONT f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{fcb1abe token=android.os.Binder@613da40})/@0x5124f48 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0}]}
-58122:12-02 21:40:43.839  3189  7108 I KravosWeather: GET https://api.rainviewer.com/public/weather-maps.json -> 200 (818 b) {"version":"2.0","generated":1796247623,"host":"https://tilecache.rainviewer.com","radar":{"past":[{"time":1796240400,"path":"/v2/radar/7bfa4b8d3157"},{"time":1796241000,"path":"/v2/radar/fb23970f121f"},{"time":179624160
-58189:12-02 21:41:01.118  7411  7411 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-58190:12-02 21:41:01.121  7411  7411 I AndroidRuntime: Using default boot image
-58191:12-02 21:41:01.121  7411  7411 I AndroidRuntime: Leaving lock profiling enabled
-58204:12-02 21:41:01.192  7411  7411 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-58261:12-02 21:41:02.224  7411  7411 D AndroidRuntime: Shutting down VM
-58337:12-02 21:41:03.967  3189  7105 I KravosWeather: GET https://api.open-meteo.com/v1/forecast?latitude=49.121,49.121,49.121,49.121,49.121,49.121,49.121,49.121,49.121,48.018,48.018,48.018,48.018,48.018,48.018,48.018, -> 200 (190894 b) [{"latitude":49.12053,"longitude":16.16495,"generationtime_ms":0.34296512603759766,"utc_offset_seconds":3600,"timezone":"Europe/Prague","timezone_abbreviation":"GMT+1","elevation":391.0,"hourly_units":{"time":"iso8601","
-58348:12-02 21:41:14.311  7442  7442 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-58349:12-02 21:41:14.314  7442  7442 I AndroidRuntime: Using default boot image
-58350:12-02 21:41:14.314  7442  7442 I AndroidRuntime: Leaving lock profiling enabled
-58363:12-02 21:41:14.381  7442  7442 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-58413:12-02 21:41:15.407  7442  7442 D AndroidRuntime: Shutting down VM
-58509:12-02 21:41:16.313   519   539 V WindowManager:     info={id=13 t=TO_FRONT f=0x80 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{c04f905 Task{2aa45e #1 type=home}}} m=TO_FRONT f=SHOW_WALLPAPER|MOVE_TO_TOP leash=Surface(name=Task=1)/@0xe2072fd sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{WCT{RemoteToken{37d3d13 Task{6a7d1fd #8 type=standard A=10192:net.kravos.weather}}} m=TO_BACK f=NONE leash=Surface(name=Task=8)/@0x95fb9fa sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{null m=TO_FRONT f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{fcb1abe token=android.os.Binder@613da40})/@0x5124f48 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0}]}
-61856:12-02 21:41:19.297   519   885 D JobScheduler: executeRunCommand(): net.kravos.weather/null/0 0 s=false f=true
+130:12-02 22:44:39.079   521  1658 V SplashScreenExceptionList: SplashScreen checking exception for package net.kravos.weather (target sdk:35) -> false
+132:12-02 22:44:39.080   838   872 V WindowManagerShell: Transition requested: android.os.BinderProxy@469f48f TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=net.kravos.weather/.ui.MainActivity } baseActivity=ComponentInfo{net.kravos.weather/net.kravos.weather.ui.MainActivity} topActivity=ComponentInfo{net.kravos.weather/net.kravos.weather.ui.MainActivity} origActivity=null realActivity=ComponentInfo{net.kravos.weather/net.kravos.weather.ui.MainActivity} numActivities=1 lastActiveTime=47377 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@f3ae31c} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{ed6b25 net.kravos.weather.ui.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+133:12-02 22:44:39.081   521  1658 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=net.kravos.weather/.ui.MainActivity} with LAUNCH_SINGLE_TOP from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+145:12-02 22:44:39.136   521  1955 D CoreBackPreview: Window{7572fcd u0 Splash Screen net.kravos.weather}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@1af783, mPriority=0, mIsAnimationCallback=false}
+170:12-02 22:44:39.204   521   540 V WindowManager: Sent Transition #6 createdAt=12-02 22:44:39.074 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=net.kravos.weather/.ui.MainActivity } baseActivity=ComponentInfo{net.kravos.weather/net.kravos.weather.ui.MainActivity} topActivity=ComponentInfo{net.kravos.weather/net.kravos.weather.ui.MainActivity} origActivity=null realActivity=ComponentInfo{net.kravos.weather/net.kravos.weather.ui.MainActivity} numActivities=1 lastActiveTime=47377 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{7725c56 Task{8bb1334 #8 type=standard A=10192:net.kravos.weather}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{457b4d7 net.kravos.weather.ui.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+172:12-02 22:44:39.204   521   540 V WindowManager:     info={id=6 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{7725c56 Task{8bb1334 #8 type=standard A=10192:net.kravos.weather}}} m=OPEN f=NONE leash=Surface(name=Task=8)/@0xc92b18a sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{WCT{RemoteToken{7bbb1c4 Task{b236bf8 #1 type=home}}} m=TO_BACK f=SHOW_WALLPAPER leash=Surface(name=Task=1)/@0x33048a4 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0}]}
+311:12-02 22:44:39.452   521   550 D AppWidgetServiceImpl: Provider info from ComponentInfo{net.kravos.weather/net.kravos.weather.widget.WeatherWidgetReceiver} won't be persisted.
+466:12-02 22:44:39.744   521   552 I ActivityManager: Start proc 3085:net.kravos.weather/u0a192 for next-top-activity {net.kravos.weather/net.kravos.weather.ui.MainActivity}
+634:12-02 22:44:40.067  3085  3085 D nativeloader: Configuring clns-6 for other apk /data/app/~~V8q1ORXEokILNOckQVzBEQ==/net.kravos.weather-4RJe_LO5iib1EoNxCn187A==/base.apk. target_sdk_version=35, uses_libraries=, library_path=/data/app/~~V8q1ORXEokILNOckQVzBEQ==/net.kravos.weather-4RJe_LO5iib1EoNxCn187A==/lib/x86_64:/data/app/~~V8q1ORXEokILNOckQVzBEQ==/net.kravos.weather-4RJe_LO5iib1EoNxCn187A==/base.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/net.kravos.weather
+651:12-02 22:44:40.108  3085  3085 V GraphicsEnvironment: ANGLE GameManagerService for net.kravos.weather: false
+652:12-02 22:44:40.108  3085  3085 V GraphicsEnvironment: net.kravos.weather is not listed in per-application setting
+1061:12-02 22:44:40.339   521   550 D AppWidgetServiceImpl: Provider info from ComponentInfo{net.kravos.weather/net.kravos.weather.widget.WeatherWidgetReceiver} won't be persisted.
+1193:12-02 22:44:40.710   521   597 E JobScheduler.JobStatus: App net.kravos.weather became active but still in NEVER bucket
+1231:12-02 22:44:40.806  1050  1050 D CarrierSvcBindHelper: onPackageModified: net.kravos.weather
+1247:12-02 22:44:40.848   521  2462 D ConnectivityService: requestNetwork for uid/pid:10192/3085 activeRequest: null callbackRequest: 83 [NetworkRequest [ REQUEST id=84, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: net.kravos.weather UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
+1251:12-02 22:44:40.850   521   758 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=84, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: net.kravos.weather UnderlyingNetworks: Null] ]
+1252:12-02 22:44:40.850   521   758 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=84, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: net.kravos.weather UnderlyingNetworks: Null] ]
+1253:12-02 22:44:40.850   521   758 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=84, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: net.kravos.weather UnderlyingNetworks: Null] ]
+1254:12-02 22:44:40.850   521   758 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=84, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: net.kravos.weather UnderlyingNetworks: Null] ]
+1298:12-02 22:44:40.958   521   550 D AppWidgetServiceImpl: Provider info from ComponentInfo{net.kravos.weather/net.kravos.weather.widget.WeatherWidgetReceiver} won't be persisted.
+1309:12-02 22:44:41.075  1050  1338 D ImsResolver: maybeAddedImsService, packageName: net.kravos.weather
+1443:12-02 22:44:41.358   521  2466 D CoreBackPreview: Window{7a9fa45 u0 net.kravos.weather/net.kravos.weather.ui.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@9a2273, mPriority=0, mIsAnimationCallback=false}
+2072:12-02 22:44:42.407   521   550 D AppWidgetServiceImpl: Provider info from ComponentInfo{net.kravos.weather/net.kravos.weather.widget.WeatherWidgetReceiver} won't be persisted.
+2076:12-02 22:44:42.409   521   550 D AppWidgetServiceImpl: Provider info from ComponentInfo{net.kravos.weather/net.kravos.weather.widget.WeatherWidgetReceiver} won't be persisted.
+2080:12-02 22:44:42.412   521   550 D AppWidgetServiceImpl: Provider info from ComponentInfo{net.kravos.weather/net.kravos.weather.widget.WeatherWidgetReceiver} won't be persisted.
+2130:12-02 22:44:42.501   521   540 I ActivityTaskManager: Displayed net.kravos.weather/.ui.MainActivity for user 0: +3s428ms
+2202:12-02 22:44:42.673  3085  3085 D WM-WorkerWrapper: Starting work for net.kravos.weather.work.RefreshWorker
+2216:12-02 22:44:42.713   521  1087 W InputManager-JNI: Input channel object '7572fcd Splash Screen net.kravos.weather (client)' was disposed without first being removed with the input manager!
+2222:12-02 22:44:42.716   521   592 I ImeTracker: net.kravos.weather:2634aa41: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+2223:12-02 22:44:42.716   521   592 I ImeTracker: net.kravos.weather:2634aa41: onCancelled at PHASE_SERVER_SHOULD_HIDE
+2224:12-02 22:44:42.718  3085  3238 I WM-WorkerWrapper: Worker result SUCCESS for Work [ id=1ca5f813-47f6-458e-94c3-3c931da25f11, tags={ net.kravos.weather.work.RefreshWorker } ]
+2285:12-02 22:44:42.905  1539  1539 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=net.kravos.weather fieldId=0 fieldName=null extras=null}, false)
+2354:12-02 22:44:42.954   521   597 W JobScheduler: Job didn't exist in JobStore: 3f9b4aa {androidx.work.systemjobscheduler} #u0a192/0 @androidx.work.systemjobscheduler@net.kravos.weather/androidx.work.impl.background.systemjob.SystemJobService
+2355:12-02 22:44:42.959   521  1394 E JobScheduler.JobStatus: App net.kravos.weather became active but still in NEVER bucket
+2422:12-02 22:44:42.997   521   597 E JobScheduler.JobStatus: App net.kravos.weather became active but still in NEVER bucket
+2526:12-02 22:44:43.111   521   550 D AppWidgetServiceImpl: Provider info from ComponentInfo{net.kravos.weather/net.kravos.weather.widget.WeatherWidgetReceiver} won't be persisted.
+2543:12-02 22:44:43.145   521   550 D AppWidgetServiceImpl: Provider info from ComponentInfo{net.kravos.weather/net.kravos.weather.widget.WeatherWidgetReceiver} won't be persisted.
+3133:12-02 22:44:44.801   521   550 D AppWidgetServiceImpl: Provider info from ComponentInfo{net.kravos.weather/net.kravos.weather.widget.WeatherWidgetReceiver} won't be persisted.
+3223:12-02 22:44:45.008  1607  1607 I AiAiEcho: AppFetcherImplV2 updateApps package:[net.kravos.weather], userId:[0], reason:[package is added.].
+4003:12-02 22:44:46.012  3085  3651 D ProfileInstaller: Installing profile for net.kravos.weather
+4273:12-02 22:44:46.559  1607  1607 I AiAiEcho: AppFetcherImpl onPackageChanged net.kravos.weather.
+4275:12-02 22:44:46.563  1607  3266 I AiAiEcho: AppIndexer Package:[net.kravos.weather] UserProfile:[0] Enabled:[true].
+4276:12-02 22:44:46.564  1607  3266 I AiAiEcho: AppFetcherImplV2 updateApps package:[net.kravos.weather], userId:[0], reason:[package is updated.].
+5103:12-02 22:44:49.232  1050  1050 D CarrierSvcBindHelper: onPackageModified: net.kravos.weather
+5315:12-02 22:44:49.608  1050  1338 D ImsResolver: maybeAddedImsService, packageName: net.kravos.weather
+7111:12-02 22:44:52.242  1607  1607 I AiAiEcho: AppFetcherImpl onPackageChanged net.kravos.weather.
+7112:12-02 22:44:52.243  1607  2601 I AiAiEcho: AppIndexer Package:[net.kravos.weather] UserProfile:[0] Enabled:[true].
+7113:12-02 22:44:52.243  1607  2601 I AiAiEcho: AppFetcherImplV2 updateApps package:[net.kravos.weather], userId:[0], reason:[package is updated.].
+9676:12-02 22:44:56.318  3085  3085 I KravosWeather: located Novi Beograd 44.817598333333336,20.412198333333333 RS
+10268:12-02 22:44:56.420  1454  4392 I BlockstoreStorage: Clearing Blockstore Data for package net.kravos.weather [CONTEXT service_id=258 ]
+11140:12-02 22:44:56.491  1404  3679 I FontLog : Package net.kravos.weather has no metadata [CONTEXT service_id=132 ]
+12861:12-02 22:44:56.703  3085  3304 I KravosWeather: GET https://api.open-meteo.com/v1/forecast?latitude=44.8176&longitude=20.4122&timezone=auto&past_days=1&forecast_days=16&wind_speed_unit=kmh&current=temperature_2m, -> 200 (39839 b) {"latitude":44.824757,"longitude":20.41275,"generationtime_ms":54.483652114868164,"utc_offset_seconds":3600,"timezone":"Europe/Belgrade","timezone_abbreviation":"GMT+1","elevation":78.0,"current_units":{"time":"iso8601",
+13599:12-02 22:44:57.140  3085  4399 I KravosWeather: GET https://seasonal-api.open-meteo.com/v1/seasonal?latitude=44.8176&longitude=20.4122&timezone=auto&monthly=temperature_2m_mean,temperature_2m_anomaly,precipitatio -> 200 (650 b) {"latitude":44.824356,"longitude":20.181818,"generationtime_ms":0.08416175842285156,"utc_offset_seconds":3600,"timezone":"Europe/Belgrade","timezone_abbreviation":"GMT+1","elevation":78.0,"monthly_units":{"time":"iso8601
+13600:12-02 22:44:57.153  3085  4397 I KravosWeather: GET https://seasonal-api.open-meteo.com/v1/seasonal?latitude=44.8176&longitude=20.4122&timezone=auto&forecast_days=46&daily=temperature_2m_max,temperature_2m_min,pr -> 200 (43604 b) {"latitude":44.824356,"longitude":20.181818,"generationtime_ms":1.5995502471923828,"utc_offset_seconds":3600,"timezone":"Europe/Belgrade","timezone_abbreviation":"GMT+1","elevation":78.0,"daily_units":{"time":"iso8601","
+13601:12-02 22:44:57.153  3085  3303 I KravosWeather: GET https://air-quality-api.open-meteo.com/v1/air-quality?latitude=44.8176&longitude=20.4122&timezone=auto&forecast_days=5&current=european_aqi,us_aqi,pm10,pm2_5,ni -> 200 (8253 b) {"latitude":44.8,"longitude":20.400002,"generationtime_ms":0.7778406143188477,"utc_offset_seconds":3600,"timezone":"Europe/Belgrade","timezone_abbreviation":"GMT+1","elevation":78.0,"current_units":{"time":"iso8601","int
+13603:12-02 22:44:57.165  3085  4401 I KravosWeather: GET https://seasonal-api.open-meteo.com/v1/seasonal?latitude=44.8176&longitude=20.4122&timezone=auto&weekly=temperature_2m_mean,temperature_2m_anomaly,precipitation -> 200 (1346 b) {"latitude":44.824356,"longitude":20.181818,"generationtime_ms":0.08368492126464844,"utc_offset_seconds":3600,"timezone":"Europe/Belgrade","timezone_abbreviation":"GMT+1","elevation":78.0,"weekly_units":{"time":"iso8601"
+14503:12-02 22:45:00.717  3085  3296 I KravosWeather: GET https://feeds.meteoalarm.org/api/v1/warnings/feeds-serbia -> 200 (1071671 b) {"warnings":[{"alert":{"identifier":"2.49.0.0.688.0.20261127063003.899702","incidents":"Update","info":[{"area":[{"areaDesc":"Pomoravlje","geocode":[{"value":"RS008","valueName":"EMMA_ID"}]}],"audience":"Private","catego
+14563:12-02 22:45:00.796  3085  3085 I KravosWeather: long range: days=46 weeks=6 months=6
+14564:12-02 22:45:00.796  3085  3085 I KravosWeather: bundle Novi Beograd: fc=true hours=408 days=17 min15=24 air=true eaqi=112.0 pollen={ALDER=0.0, BIRCH=0.0, OLIVE=0.0, GRASS=0.0, MUGWORT=0.0, RAGWEED=0.0} warnings=64
+17592:12-02 22:45:08.253  4671  4671 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+17593:12-02 22:45:08.283  4671  4671 I AndroidRuntime: Using default boot image
+17594:12-02 22:45:08.283  4671  4671 I AndroidRuntime: Leaving lock profiling enabled
+17682:12-02 22:45:08.660  4671  4671 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+18199:12-02 22:45:09.829  4671  4671 D AndroidRuntime: Shutting down VM
+19347:12-02 22:45:13.843  4872  4872 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+19348:12-02 22:45:13.846  4872  4872 I AndroidRuntime: Using default boot image
+19349:12-02 22:45:13.846  4872  4872 I AndroidRuntime: Leaving lock profiling enabled
+19475:12-02 22:45:14.083  4872  4872 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+20117:12-02 22:45:15.169  4872  4872 D AndroidRuntime: Shutting down VM
+38891:12-02 22:45:39.260  5545  5545 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+38908:12-02 22:45:39.268  5545  5545 I AndroidRuntime: Using default boot image
+38909:12-02 22:45:39.268  5545  5545 I AndroidRuntime: Leaving lock profiling enabled
+39235:12-02 22:45:39.444  5545  5545 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+41653:12-02 22:45:40.558  5545  5545 D AndroidRuntime: Shutting down VM
+42591:12-02 22:45:41.873   521   540 V WindowManager:     info={id=7 t=TO_FRONT f=0x80 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{7bbb1c4 Task{b236bf8 #1 type=home}}} m=TO_FRONT f=SHOW_WALLPAPER|MOVE_TO_TOP leash=Surface(name=Task=1)/@0x33048a4 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{WCT{RemoteToken{7725c56 Task{8bb1334 #8 type=standard A=10192:net.kravos.weather}}} m=TO_BACK f=NONE leash=Surface(name=Task=8)/@0xc92b18a sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{null m=TO_FRONT f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{d3d8602 token=android.os.Binder@3335b4d})/@0x5fd990 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0}]}
+42672:12-02 22:45:42.283   521   543 W ActivityTaskManager: Activity top resumed state loss timeout for ActivityRecord{e871688 u0 net.kravos.weather/.ui.MainActivity t8}
+43721:12-02 22:45:50.389  6041  6041 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+43722:12-02 22:45:50.393  6041  6041 I AndroidRuntime: Using default boot image
+43723:12-02 22:45:50.393  6041  6041 I AndroidRuntime: Leaving lock profiling enabled
+43737:12-02 22:45:50.482  6041  6041 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+44218:12-02 22:45:51.566  6041  6041 D AndroidRuntime: Shutting down VM
+45373:12-02 22:45:58.767  6213  6213 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+45374:12-02 22:45:58.771  6213  6213 I AndroidRuntime: Using default boot image
+45375:12-02 22:45:58.774  6213  6213 I AndroidRuntime: Leaving lock profiling enabled
+45389:12-02 22:45:58.911  6213  6213 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+45444:12-02 22:45:59.956  6213  6213 D AndroidRuntime: Shutting down VM
+55212:12-02 22:46:15.218  6661  6661 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+55213:12-02 22:46:15.222  6661  6661 I AndroidRuntime: Using default boot image
+55214:12-02 22:46:15.222  6661  6661 I AndroidRuntime: Leaving lock profiling enabled
+55227:12-02 22:46:15.321  6661  6661 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+55309:12-02 22:46:16.364  6661  6661 D AndroidRuntime: Shutting down VM
+55453:12-02 22:46:17.387   521   540 V WindowManager:     info={id=8 t=TO_FRONT f=0x80 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{7bbb1c4 Task{b236bf8 #1 type=home}}} m=TO_FRONT f=SHOW_WALLPAPER|MOVE_TO_TOP leash=Surface(name=Task=1)/@0x33048a4 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{WCT{RemoteToken{7725c56 Task{8bb1334 #8 type=standard A=10192:net.kravos.weather}}} m=TO_BACK f=NONE leash=Surface(name=Task=8)/@0xc92b18a sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{null m=TO_FRONT f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{d3d8602 token=android.os.Binder@3335b4d})/@0x5fd990 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0}]}
+55612:12-02 22:46:31.151  6747  6747 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+55613:12-02 22:46:31.155  6747  6747 I AndroidRuntime: Using default boot image
+55614:12-02 22:46:31.155  6747  6747 I AndroidRuntime: Leaving lock profiling enabled
+55627:12-02 22:46:31.240  6747  6747 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+55686:12-02 22:46:32.282  6747  6747 D AndroidRuntime: Shutting down VM
+55785:12-02 22:46:33.241   521   540 V WindowManager:     info={id=9 t=TO_FRONT f=0x80 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{7bbb1c4 Task{b236bf8 #1 type=home}}} m=TO_FRONT f=SHOW_WALLPAPER|MOVE_TO_TOP leash=Surface(name=Task=1)/@0x33048a4 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{WCT{RemoteToken{7725c56 Task{8bb1334 #8 type=standard A=10192:net.kravos.weather}}} m=TO_BACK f=NONE leash=Surface(name=Task=8)/@0xc92b18a sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{null m=TO_FRONT f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{d3d8602 token=android.os.Binder@3335b4d})/@0x5fd990 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0}]}
+55903:12-02 22:46:33.922  3085  3304 I KravosWeather: GET https://api.rainviewer.com/public/weather-maps.json -> 200 (818 b) {"version":"2.0","generated":1796251522,"host":"https://tilecache.rainviewer.com","radar":{"past":[{"time":1796244000,"path":"/v2/radar/951e2f9194f1"},{"time":1796244600,"path":"/v2/radar/90732025553d"},{"time":179624520
+57136:12-02 22:46:56.408  6958  6958 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+57137:12-02 22:46:56.411  6958  6958 I AndroidRuntime: Using default boot image
+57138:12-02 22:46:56.411  6958  6958 I AndroidRuntime: Leaving lock profiling enabled
+57151:12-02 22:46:56.492  6958  6958 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+57289:12-02 22:46:57.533  6958  6958 D AndroidRuntime: Shutting down VM
+57383:12-02 22:47:09.669  7043  7043 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+57384:12-02 22:47:09.674  7043  7043 I AndroidRuntime: Using default boot image
+57385:12-02 22:47:09.674  7043  7043 I AndroidRuntime: Leaving lock profiling enabled
+57399:12-02 22:47:09.768  7043  7043 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+57450:12-02 22:47:10.822  7043  7043 D AndroidRuntime: Shutting down VM
+57527:12-02 22:47:14.779  7070  7070 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+57528:12-02 22:47:14.782  7070  7070 I AndroidRuntime: Using default boot image
+57529:12-02 22:47:14.782  7070  7070 I AndroidRuntime: Leaving lock profiling enabled
+57542:12-02 22:47:14.862  7070  7070 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+57588:12-02 22:47:15.896  7070  7070 D AndroidRuntime: Shutting down VM
+57676:12-02 22:47:18.035  3085  6839 I KravosWeather: GET https://api.open-meteo.com/v1/forecast?latitude=49.121,49.121,49.121,49.121,49.121,49.121,49.121,49.121,49.121,48.018,48.018,48.018,48.018,48.018,48.018,48.018, -> 200 (190915 b) [{"latitude":49.12053,"longitude":16.16495,"generationtime_ms":0.3790855407714844,"utc_offset_seconds":3600,"timezone":"Europe/Prague","timezone_abbreviation":"GMT+1","elevation":391.0,"hourly_units":{"time":"iso8601","t
+57695:12-02 22:47:35.018  7101  7101 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+57696:12-02 22:47:35.022  7101  7101 I AndroidRuntime: Using default boot image
+57697:12-02 22:47:35.022  7101  7101 I AndroidRuntime: Leaving lock profiling enabled
+57710:12-02 22:47:35.104  7101  7101 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+57759:12-02 22:47:36.146  7101  7101 D AndroidRuntime: Shutting down VM
+57961:12-02 22:47:46.289  7150  7150 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+57962:12-02 22:47:46.292  7150  7150 I AndroidRuntime: Using default boot image
+57963:12-02 22:47:46.293  7150  7150 I AndroidRuntime: Leaving lock profiling enabled
+57976:12-02 22:47:46.373  7150  7150 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+58033:12-02 22:47:47.412  7150  7150 D AndroidRuntime: Shutting down VM
+58113:12-02 22:47:57.523  7172  7172 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+58114:12-02 22:47:57.526  7172  7172 I AndroidRuntime: Using default boot image
+58115:12-02 22:47:57.526  7172  7172 I AndroidRuntime: Leaving lock profiling enabled
+58128:12-02 22:47:57.607  7172  7172 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+58178:12-02 22:47:58.643  7172  7172 D AndroidRuntime: Shutting down VM
+58338:12-02 22:47:59.603   521   540 V WindowManager:     info={id=10 t=TO_FRONT f=0x80 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{7bbb1c4 Task{b236bf8 #1 type=home}}} m=TO_FRONT f=SHOW_WALLPAPER|MOVE_TO_TOP leash=Surface(name=Task=1)/@0x33048a4 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{WCT{RemoteToken{7725c56 Task{8bb1334 #8 type=standard A=10192:net.kravos.weather}}} m=TO_BACK f=NONE leash=Surface(name=Task=8)/@0xc92b18a sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{null m=TO_FRONT f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{d3d8602 token=android.os.Binder@3335b4d})/@0x5fd990 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0}]}
+58398:12-02 22:48:04.612  7202  7202 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+58399:12-02 22:48:04.616  7202  7202 I AndroidRuntime: Using default boot image
+58400:12-02 22:48:04.616  7202  7202 I AndroidRuntime: Leaving lock profiling enabled
+58413:12-02 22:48:04.695  7202  7202 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+58461:12-02 22:48:05.717  7202  7202 D AndroidRuntime: Shutting down VM
+58574:12-02 22:48:11.791  7230  7230 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+58575:12-02 22:48:11.795  7230  7230 I AndroidRuntime: Using default boot image
+58576:12-02 22:48:11.795  7230  7230 I AndroidRuntime: Leaving lock profiling enabled
+58589:12-02 22:48:11.874  7230  7230 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+58634:12-02 22:48:12.890  7230  7230 D AndroidRuntime: Shutting down VM
+58717:12-02 22:48:13.783  1539  1539 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x8001(Normal) imeOptions=0x2000006 privateImeOptions=null actionName=DONE actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=null label=null packageName=net.kravos.weather fieldId=-1 fieldName=null extras=Bundle[mParcelledData.dataSize=404]}, false)
+58720:12-02 22:48:13.785  3085  3085 I ImeTracker: net.kravos.weather:36d0ddd: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT_BY_INSETS_API
+58727:12-02 22:48:13.793  3085  3085 I ImeTracker: net.kravos.weather:cd0a5ed5: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
+58746:12-02 22:48:13.815  1539  1539 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x8001(Normal) imeOptions=0x2000006 privateImeOptions=null actionName=DONE actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=null label=null packageName=net.kravos.weather fieldId=-1 fieldName=null extras=Bundle[mParcelledData.dataSize=404]}, true)
+58750:12-02 22:48:13.817  1539  1539 I GoogleInputMethodService: GoogleInputMethodService.onStartInputView():1995 onStartInputView(EditorInfo{inputType=0x8001(Normal) imeOptions=0x2000006 privateImeOptions=null actionName=DONE actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=null label=null packageName=net.kravos.weather fieldId=-1 fieldName=null extras=Bundle[{android.support.text.emoji.emojiCompat_metadataVersion=9, androidx.core.view.inputmethod.EditorInfoCompat.STYLUS_HANDWRITING_ENABLED=true, android.support.text.emoji.emojiCompat_replaceAll=false}]}, false)
+58763:12-02 22:48:13.865  1539  1539 I AndroidIME: AbstractIme.onActivate():86 LatinIme.onActivate() : EditorInfo = inputType=0x8001(Normal) imeOptions=0x2000006 privateImeOptions=null actionName=DONE actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=null label=null packageName=net.kravos.weather fieldId=-1 fieldName=null extras=Bundle[{android.support.text.emoji.emojiCompat_metadataVersion=9, androidx.core.view.inputmethod.EditorInfoCompat.STYLUS_HANDWRITING_ENABLED=true, android.support.text.emoji.emojiCompat_replaceAll=false}], IncognitoMode = false, DeviceLocked = false
+58785:12-02 22:48:13.887   521  2196 I ImeTracker: net.kravos.weather:36d0ddd: onFailed at PHASE_WM_SHOW_IME_RUNNER
+58786:12-02 22:48:13.887   521  1955 D CoreBackPreview: Window{7a9fa45 u0 net.kravos.weather/net.kravos.weather.ui.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@a743b20, mPriority=0, mIsAnimationCallback=false}
+59048:12-02 22:48:14.713  3085  3085 I ImeTracker: net.kravos.weather:cd0a5ed5: onShown
+59134:12-02 22:48:18.026  3085  6839 I KravosWeather: GET https://geocoding-api.open-meteo.com/v1/search?name=Thessaloniki&count=12&language=sr&format=json -> 200 (1163 b) {"results":[{"id":734077,"name":"Solun","latitude":40.64072,"longitude":22.93493,"elevation":-9999.0,"feature_code":"PPLA","country_code":"GR","admin1_id":6697801,"admin2_id":734075,"admin3_id":8133841,"timezone":"Europe
+59147:12-02 22:48:23.043  7301  7301 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+59148:12-02 22:48:23.046  7301  7301 I AndroidRuntime: Using default boot image
+59149:12-02 22:48:23.046  7301  7301 I AndroidRuntime: Leaving lock profiling enabled
+59162:12-02 22:48:23.124  7301  7301 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+59225:12-02 22:48:24.155  7301  7301 D AndroidRuntime: Shutting down VM
+59381:12-02 22:48:25.064  3085  3085 I ImeTracker: net.kravos.weather:788fb096: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+59382:12-02 22:48:25.065  3085  3085 I ImeTracker: net.kravos.weather:f9225816: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+59390:12-02 22:48:25.076  1539  1539 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=net.kravos.weather fieldId=0 fieldName=null extras=null}, true)
+59394:12-02 22:48:25.082  3085  3085 I ImeTracker: net.kravos.weather:f9225816: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+59395:12-02 22:48:25.083  3085  3085 I ImeTracker: net.kravos.weather:a870dca4: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+59396:12-02 22:48:25.083   521  2420 I ImeTracker: net.kravos.weather:a870dca4: onCancelled at PHASE_SERVER_SHOULD_HIDE
+59397:12-02 22:48:25.084  3085  3085 I ImeTracker: net.kravos.weather:788fb096: onHidden
+59401:12-02 22:48:25.088  3085  6839 I KravosWeather: GET https://api.open-meteo.com/v1/forecast?latitude=40.6407&longitude=22.9349&timezone=auto&past_days=1&forecast_days=16&wind_speed_unit=kmh&current=temperature_2m, -> 200 (38847 b) {"latitude":40.665985,"longitude":22.88998,"generationtime_ms":5.487203598022461,"utc_offset_seconds":7200,"timezone":"Europe/Athens","timezone_abbreviation":"GMT+2","elevation":10.0,"current_units":{"time":"iso8601","in
+59402:12-02 22:48:25.088   521  2420 D CoreBackPreview: Window{7a9fa45 u0 net.kravos.weather/net.kravos.weather.ui.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@2de907a, mPriority=0, mIsAnimationCallback=false}
+59403:12-02 22:48:25.326  3085  3085 W FrameTracker: Missed SF frame:UNKNOWN: 80, 15232, 0, CUJ=J<IME_INSETS_ANIMATION::1@1@net.kravos.weather>
+59405:12-02 22:48:25.654  3085  6829 I KravosWeather: GET https://air-quality-api.open-meteo.com/v1/air-quality?latitude=40.6407&longitude=22.9349&timezone=auto&forecast_days=5&current=european_aqi,us_aqi,pm10,pm2_5,ni -> 200 (8290 b) {"latitude":40.6,"longitude":22.900002,"generationtime_ms":1.1261701583862305,"utc_offset_seconds":7200,"timezone":"Europe/Athens","timezone_abbreviation":"GMT+2","elevation":10.0,"current_units":{"time":"iso8601","inter
+59406:12-02 22:48:25.674  3085  7323 I KravosWeather: GET https://seasonal-api.open-meteo.com/v1/seasonal?latitude=40.6407&longitude=22.9349&timezone=auto&forecast_days=46&daily=temperature_2m_max,temperature_2m_min,pr -> 200 (43577 b) {"latitude":40.6089,"longitude":23.0,"generationtime_ms":10.454416275024414,"utc_offset_seconds":7200,"timezone":"Europe/Athens","timezone_abbreviation":"GMT+2","elevation":10.0,"daily_units":{"time":"iso8601","temperatu
+59407:12-02 22:48:25.676  3085  7324 I KravosWeather: GET https://seasonal-api.open-meteo.com/v1/seasonal?latitude=40.6407&longitude=22.9349&timezone=auto&weekly=temperature_2m_mean,temperature_2m_anomaly,precipitation -> 200 (1335 b) {"latitude":40.6089,"longitude":23.0,"generationtime_ms":0.07355213165283203,"utc_offset_seconds":7200,"timezone":"Europe/Athens","timezone_abbreviation":"GMT+2","elevation":10.0,"weekly_units":{"time":"iso8601","tempera
+59408:12-02 22:48:25.677  3085  7327 I KravosWeather: GET https://seasonal-api.open-meteo.com/v1/seasonal?latitude=40.6407&longitude=22.9349&timezone=auto&monthly=temperature_2m_mean,temperature_2m_anomaly,precipitatio -> 200 (645 b) {"latitude":40.6089,"longitude":23.0,"generationtime_ms":0.07736682891845703,"utc_offset_seconds":7200,"timezone":"Europe/Athens","timezone_abbreviation":"GMT+2","elevation":10.0,"monthly_units":{"time":"iso8601","temper
+59409:12-02 22:48:26.846  3085  7325 I KravosWeather: GET https://feeds.meteoalarm.org/api/v1/warnings/feeds-greece -> 200 (212336 b) {"warnings":[{"alert":{"identifier":"2.49.0.0.300.0.GR.261127102700.020000002","incidents":"Update","info":[{"area":[{"areaDesc":"West Sterea","geocode":[{"value":"GR002","valueName":"EMMA_ID"}]}],"category":["Met"],"cer
+59410:12-02 22:48:26.867  3085  3085 I KravosWeather: long range: days=46 weeks=6 months=6
+59411:12-02 22:48:26.867  3085  3085 I KravosWeather: bundle Solun: fc=true hours=399 days=16 min15=24 air=true eaqi=46.0 pollen={ALDER=0.0, BIRCH=0.0, OLIVE=0.0, GRASS=0.0, MUGWORT=0.0, RAGWEED=0.0} warnings=7
+59438:12-02 22:48:42.792  7359  7359 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+59439:12-02 22:48:42.796  7359  7359 I AndroidRuntime: Using default boot image
+59440:12-02 22:48:42.796  7359  7359 I AndroidRuntime: Leaving lock profiling enabled
+59453:12-02 22:48:42.881  7359  7359 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+59551:12-02 22:48:43.937  7359  7359 D AndroidRuntime: Shutting down VM
+59696:12-02 22:48:50.020  7408  7408 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+59697:12-02 22:48:50.024  7408  7408 I AndroidRuntime: Using default boot image
+59698:12-02 22:48:50.024  7408  7408 I AndroidRuntime: Leaving lock profiling enabled
+59711:12-02 22:48:50.104  7408  7408 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+59772:12-02 22:48:51.154  7408  7408 D AndroidRuntime: Shutting down VM
+59869:12-02 22:49:04.815  7449  7449 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+59870:12-02 22:49:04.818  7449  7449 I AndroidRuntime: Using default boot image
+59871:12-02 22:49:04.818  7449  7449 I AndroidRuntime: Leaving lock profiling enabled
+59884:12-02 22:49:04.895  7449  7449 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+59938:12-02 22:49:05.922  7449  7449 D AndroidRuntime: Shutting down VM
+60045:12-02 22:49:11.893  7471  7471 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+60046:12-02 22:49:11.897  7471  7471 I AndroidRuntime: Using default boot image
+60047:12-02 22:49:11.897  7471  7471 I AndroidRuntime: Leaving lock profiling enabled
+60060:12-02 22:49:11.977  7471  7471 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+60107:12-02 22:49:12.996  7471  7471 D AndroidRuntime: Shutting down VM
+60185:12-02 22:49:13.931  3085  3085 I KravosWeather: long range: days=46 weeks=6 months=6
+60186:12-02 22:49:13.931  3085  3085 I KravosWeather: bundle Novi Beograd: fc=true hours=408 days=17 min15=24 air=true eaqi=112.0 pollen={ALDER=0.0, BIRCH=0.0, OLIVE=0.0, GRASS=0.0, MUGWORT=0.0, RAGWEED=0.0} warnings=64
+60210:12-02 22:49:27.683  7519  7519 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+60211:12-02 22:49:27.687  7519  7519 I AndroidRuntime: Using default boot image
+60212:12-02 22:49:27.687  7519  7519 I AndroidRuntime: Leaving lock profiling enabled
+60225:12-02 22:49:27.767  7519  7519 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+60282:12-02 22:49:28.798  7519  7519 D AndroidRuntime: Shutting down VM
+60385:12-02 22:49:29.751   521   540 V WindowManager:     info={id=11 t=TO_FRONT f=0x80 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{7bbb1c4 Task{b236bf8 #1 type=home}}} m=TO_FRONT f=SHOW_WALLPAPER|MOVE_TO_TOP leash=Surface(name=Task=1)/@0x33048a4 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{WCT{RemoteToken{7725c56 Task{8bb1334 #8 type=standard A=10192:net.kravos.weather}}} m=TO_BACK f=NONE leash=Surface(name=Task=8)/@0xc92b18a sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{null m=TO_FRONT f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{d3d8602 token=android.os.Binder@3335b4d})/@0x5fd990 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0}]}
+60437:12-02 22:49:34.880  7552  7552 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+60438:12-02 22:49:34.884  7552  7552 I AndroidRuntime: Using default boot image
+60439:12-02 22:49:34.884  7552  7552 I AndroidRuntime: Leaving lock profiling enabled
+60453:12-02 22:49:34.965  7552  7552 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+60521:12-02 22:49:35.998  7552  7552 D AndroidRuntime: Shutting down VM
+60613:12-02 22:49:36.972   521   540 V WindowManager:     info={id=12 t=TO_FRONT f=0x80 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{7bbb1c4 Task{b236bf8 #1 type=home}}} m=TO_FRONT f=SHOW_WALLPAPER|MOVE_TO_TOP leash=Surface(name=Task=1)/@0x33048a4 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{WCT{RemoteToken{7725c56 Task{8bb1334 #8 type=standard A=10192:net.kravos.weather}}} m=TO_BACK f=NONE leash=Surface(name=Task=8)/@0xc92b18a sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{null m=TO_FRONT f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{d3d8602 token=android.os.Binder@3335b4d})/@0x5fd990 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0}]}
+60658:12-02 22:49:37.774  3085  7325 I KravosWeather: GET https://api.rainviewer.com/public/weather-maps.json -> 200 (818 b) {"version":"2.0","generated":1796251522,"host":"https://tilecache.rainviewer.com","radar":{"past":[{"time":1796244000,"path":"/v2/radar/951e2f9194f1"},{"time":1796244600,"path":"/v2/radar/90732025553d"},{"time":179624520
+60684:12-02 22:49:55.129  7615  7615 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+60685:12-02 22:49:55.133  7615  7615 I AndroidRuntime: Using default boot image
+60686:12-02 22:49:55.133  7615  7615 I AndroidRuntime: Leaving lock profiling enabled
+60699:12-02 22:49:55.210  7615  7615 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+60760:12-02 22:49:56.250  7615  7615 D AndroidRuntime: Shutting down VM
+60831:12-02 22:49:58.279  3085  7602 I KravosWeather: GET https://api.open-meteo.com/v1/forecast?latitude=49.121,49.121,49.121,49.121,49.121,49.121,49.121,49.121,49.121,48.018,48.018,48.018,48.018,48.018,48.018,48.018, -> 200 (190955 b) [{"latitude":49.12053,"longitude":16.16495,"generationtime_ms":0.23090839385986328,"utc_offset_seconds":3600,"timezone":"Europe/Prague","timezone_abbreviation":"GMT+1","elevation":391.0,"hourly_units":{"time":"iso8601","
+60857:12-02 22:50:08.392  7647  7647 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+60858:12-02 22:50:08.395  7647  7647 I AndroidRuntime: Using default boot image
+60859:12-02 22:50:08.395  7647  7647 I AndroidRuntime: Leaving lock profiling enabled
+60872:12-02 22:50:08.473  7647  7647 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+60921:12-02 22:50:09.506  7647  7647 D AndroidRuntime: Shutting down VM
+61077:12-02 22:50:10.473   521   540 V WindowManager:     info={id=13 t=TO_FRONT f=0x80 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{7bbb1c4 Task{b236bf8 #1 type=home}}} m=TO_FRONT f=SHOW_WALLPAPER|MOVE_TO_TOP leash=Surface(name=Task=1)/@0x33048a4 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{WCT{RemoteToken{7725c56 Task{8bb1334 #8 type=standard A=10192:net.kravos.weather}}} m=TO_BACK f=NONE leash=Surface(name=Task=8)/@0xc92b18a sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{null m=TO_FRONT f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{d3d8602 token=android.os.Binder@3335b4d})/@0x5fd990 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0}]}
+61134:12-02 22:50:13.416   521  1532 D JobScheduler: executeRunCommand(): net.kravos.weather/null/0 0 s=false f=true
