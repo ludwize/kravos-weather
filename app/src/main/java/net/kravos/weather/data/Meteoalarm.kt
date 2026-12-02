@@ -25,6 +25,18 @@ object Meteoalarm {
         Normalizer.normalize(Translit.toLatin(s).lowercase(), Normalizer.Form.NFD)
             .replace(Regex("\\p{Mn}+"), "").replace('đ', 'd')
 
+    private val COUNTRY_NAMES = setOf(
+        "srbija", "serbia", "republika srbija", "grcka", "greece", "slovenija", "slovenia", "hrvatska", "croatia",
+        "bosna i hercegovina", "bosnia and herzegovina", "crna gora", "montenegro", "makedonija", "north macedonia",
+        "severna makedonija", "madjarska", "hungary", "rumunija", "romania", "bugarska", "bulgaria", "austrija", "austria",
+        "nemacka", "germany", "italija", "italy", "francuska", "france", "spanija", "spain", "portugal", "svajcarska",
+        "switzerland", "ceska", "czechia", "slovacka", "slovakia", "poljska", "poland", "kanada", "canada",
+    )
+
+    /** True when [needle] appears in [hay] as whole words. */
+    private fun hasWord(hay: String, needle: String): Boolean =
+        Regex("(^| )" + Regex.escape(needle) + "( |$)").containsMatchIn(hay)
+
     private fun levelOf(info: JSONObject): Int {
         val params = info.optJSONArray("parameter")
         if (params != null) for (i in 0 until params.length()) {
@@ -65,7 +77,8 @@ object Meteoalarm {
     fun parse(json: String, placeHints: List<String>): List<Warning> {
         val root = JSONObject(json)
         val arr = root.optJSONArray("warnings") ?: return emptyList()
-        val hints = placeHints.filter { it.length >= 3 }.map { norm(it) }
+        // Country names must never count as a local hint: "Zapadna Srbija" contains "Srbija", which would flag every region.
+        val hints = placeHints.filter { it.length >= 3 }.map { norm(it) }.filter { it !in COUNTRY_NAMES }.distinct()
         val out = ArrayList<Warning>()
         for (i in 0 until arr.length()) {
             val w = arr.optJSONObject(i) ?: continue
@@ -79,7 +92,7 @@ object Meteoalarm {
             val level = levelOf(info)
             if (level <= 1) continue
             val areaNorm = areas.map { norm(it) }
-            val matches = hints.any { h -> areaNorm.any { a -> a.contains(h) || h.contains(a) } }
+            val matches = hints.any { h -> areaNorm.any { a -> a == h || hasWord(a, h) || hasWord(h, a) } }
             out += Warning(
                 id = w.optString("uuid").ifBlank { alert.optString("identifier") + i },
                 event = Translit.toLatin(info.optString("event")),
